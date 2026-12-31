@@ -1,5 +1,4 @@
-# Bayesian-MAR-Model
-Efficient Bayesian Group Selection for Matrix Autoregressive Models
+
 # Efficient Bayesian Group Selection for Matrix Autoregressive Models
 
 # 矩陣自迴歸模型的高效貝氏群組選擇
