@@ -10,9 +10,9 @@ Institute of Statistics and Data Science
 
 ## Project Files
 
-- [專案簡報 Presentation](slides/論文簡報.pdf)
-- [完整論文 Full Report](report/碩士論文.pdf)
-- [完整程式碼 Source Code](code/)
+- [專案簡報 Presentation](Slides/論文簡報.pdf)
+- [完整論文 Full Report](Report/碩士論文.pdf)
+- [完整程式碼 Source Code](Code/)
 
 ## 1. Research Background
 
