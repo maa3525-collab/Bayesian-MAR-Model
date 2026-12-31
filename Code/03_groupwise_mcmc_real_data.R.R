@@ -84,7 +84,10 @@ SAVE_HEATMAP_FINAL <- TRUE
 ###############################################################################
 ## 0.3 檔案路徑：請改成你電腦上的位置
 ###############################################################################
-wide_trans_fp <- "C:/Users/RBteam/Downloads/oecd_19country_7var_1996Q3_2019Q4_paper_transform_long/oecd_19country_7var_1996Q3_2019Q4_paper_transform_wide_trans.csv"
+wide_trans_fp <- file.path(
+  "Data",
+  "oecd_19country_7var_1996Q3_2019Q4_paper_transform_wide_trans.csv"
+)
 
 stopifnot(file.exists(wide_trans_fp))
 
